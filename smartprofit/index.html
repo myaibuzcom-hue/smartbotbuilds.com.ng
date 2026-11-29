@@ -134,6 +134,7 @@ input:focus,select:focus{outline:none;border-color:var(--g);background:#fff;box-
       <div class="step-dot"></div>
       <div class="step-dot"></div>
       <div class="step-dot"></div>
+      <div class="step-dot"></div>
     </div>
     
     <!-- Step 1 -->
@@ -172,10 +173,24 @@ input:focus,select:focus{outline:none;border-color:var(--g);background:#fff;box-
     <!-- Step 4 -->
     <div id="step-4" style="display:none;">
       <span class="modal-icon">📊</span>
-      <h2>3. Watch Your Profit</h2>
-      <p>Your dashboard shows exactly how much cash you have, what you are owed, and a chart of your daily profit. Ready to start?</p>
+      <h2>4. Watch Your Profit</h2>
+      <p>Your dashboard shows exactly how much cash you have, what you are owed, and a chart of your daily profit.</p>
       <div class="modal-actions">
-        <button class="b" onclick="startFresh()">Start Fresh</button>
+        <button class="b" onclick="nextStep(5)">Next</button>
+        <button class="modal-skip" onclick="closeOnboarding()">Skip Tour</button>
+      </div>
+    </div>
+
+    <!-- Step 5: Data Security -->
+    <div id="step-5" style="display:none;">
+      <span class="modal-icon">🔒</span>
+      <h2>Important: Data Security</h2>
+      <p>Your data is <b>100% private</b>. We don't even have access to it because it is saved directly on this device.</p>
+      <p style="font-size: 0.95rem; color: #ef4444; font-weight: 600; margin-bottom: 24px; background: #fef2f2; padding: 12px; border-radius: 8px; border: 1px solid #fecaca;">
+        The only risk is if you clear your browser cache, change your phone, or lose this device. Please go to Settings and <b>download a backup weekly</b>.
+      </p>
+      <div class="modal-actions">
+        <button class="b" onclick="startFresh()">Got it, Start Fresh</button>
         <button class="b o" onclick="loadDemoData()">Load Demo Data</button>
       </div>
     </div>
